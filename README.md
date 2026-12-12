@@ -14,7 +14,7 @@ Streamer Launch BoxはTwitch配信向けのデスクトップアプリです。
 
 ## macOS 試作版
 
-[macOS試作版 v0.1.0 のダウンロード](https://github.com/UtahArts/StreamerLaunchBox-Releases/releases/tag/mac-preview-v0.1.0)
+[macOS試作版 v0.1.1 のダウンロード](https://github.com/UtahArts/StreamerLaunchBox-Releases/releases/tag/mac-preview-v0.1.1)
 
 - 対象は macOS 14 以降。Apple Silicon（Mシリーズ）用とIntel Mac用のZIPを用意しています。
 - プリセットに登録したアプリ・フォルダー・Webページを一括で開けます。
